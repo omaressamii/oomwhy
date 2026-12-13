@@ -1,0 +1,4 @@
+[    0.000000] Linux version 6.8.0-45-generic (buildd@lcy02) #45-Ubuntu SMP PREEMPT_DYNAMIC
+[    0.000000] Command line: BOOT_IMAGE=/vmlinuz-6.8.0-45-generic root=/dev/mapper/vg-root ro quiet
+[    1.203418] systemd[1]: Detected architecture x86-64.
+[   12.882301] EXT4-fs (dm-0): mounted filesystem with ordered data mode

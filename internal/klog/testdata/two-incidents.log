@@ -1,0 +1,6 @@
+[ 1200.100000] node invoked oom-killer: gfp_mask=0x140cca, order=0, oom_score_adj=0
+[ 1200.100100] oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=/,mems_allowed=0,oom_memcg=/docker/abc123,task_memcg=/docker/abc123,task=node,pid=512,uid=1000
+[ 1200.100200] Memory cgroup out of memory: Killed process 512 (node) total-vm:2048000kB, anon-rss:1024000kB, file-rss:0kB, shmem-rss:0kB, UID:1000 pgtables:4096kB oom_score_adj:0
+[ 4800.500000] java invoked oom-killer: gfp_mask=0x140cca, order=0, oom_score_adj=0
+[ 4800.500100] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/tomcat.service,task=java,pid=512,uid=998
+[ 4800.500200] Out of memory: Killed process 512 (java) total-vm:8192000kB, anon-rss:7000000kB, file-rss:0kB, shmem-rss:0kB, UID:998 pgtables:16000kB oom_score_adj:-500

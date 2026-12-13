@@ -1,0 +1,7 @@
+[ 9021.114523] python3 invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+[ 9021.114601] CPU: 2 PID: 8891 Comm: python3 Not tainted 6.5.0-27-generic #28-Ubuntu
+[ 9021.114712] Mem-Info:
+[ 9021.114800] Node 0 DMA free:15904kB boost:0kB min:0kB low:0kB high:0kB
+[ 9021.114915] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-3.scope,task=python3,pid=8891,uid=1000
+[ 9021.115002] Out of memory: Killed process 8891 (python3) total-vm:6123492kB, anon-rss:5987240kB, file-rss:188416kB, shmem-rss:0kB, UID:1000 pgtables:12112kB oom_score_adj:0
+[ 9021.115210] oom_reaper: reaped process 8891 (python3), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB

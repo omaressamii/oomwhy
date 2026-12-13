@@ -1,0 +1,5 @@
+Dec 12 03:44:19 db-02 kernel: [12345.678901] postgres invoked oom-killer: gfp_mask=0x24201ca, order=0, oom_score_adj=0
+Dec 12 03:44:19 db-02 kernel: [12345.679120] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+Dec 12 03:44:19 db-02 kernel: [12345.679130] [ 1234]   998  1234  1234567   987654    1234        0             0 postgres
+Dec 12 03:44:19 db-02 kernel: [12345.679140] Out of memory: Kill process 1234 (postgres) score 900 or sacrifice child
+Dec 12 03:44:19 db-02 kernel: [12345.679141] Killed process 1234 (postgres) total-vm:4938268kB, anon-rss:3950616kB, file-rss:0kB

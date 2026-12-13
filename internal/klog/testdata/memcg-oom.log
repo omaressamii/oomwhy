@@ -1,0 +1,7 @@
+2026-12-12T21:14:03+0200 node-01 kernel: node invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+2026-12-12T21:14:03+0200 node-01 kernel: CPU: 5 PID: 44211 Comm: node Not tainted 6.8.0-45-generic #45-Ubuntu
+2026-12-12T21:14:03+0200 node-01 kernel: Mem-Info:
+2026-12-12T21:14:03+0200 node-01 kernel: active_anon:812345 inactive_anon:12000 isolated_anon:0
+2026-12-12T21:14:03+0200 node-01 kernel: oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=/kubepods.slice,mems_allowed=0,oom_memcg=/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod8f1e2a1c_4b3d_4a55_9c11_0e7d3f2a1b6c.slice,task_memcg=/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod8f1e2a1c_4b3d_4a55_9c11_0e7d3f2a1b6c.slice/cri-containerd-9d3f8a1c2b4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f7a8b9c0d1e2f.scope,task=node,pid=44211,uid=1000
+2026-12-12T21:14:03+0200 node-01 kernel: Memory cgroup out of memory: Killed process 44211 (node) total-vm:3081524kB, anon-rss:1512332kB, file-rss:24576kB, shmem-rss:0kB, UID:1000 pgtables:8192kB oom_score_adj:0
+2026-12-12T21:14:04+0200 node-01 kernel: oom_reaper: reaped process 44211 (node), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB
