@@ -34,7 +34,7 @@ and puts it back together into one record per kill.
 ## Install
 
 ```
-go install github.com/omaressamii/oomwhy@latest
+go install github.com/omaressamii/oomwhy/cmd/oomwhy@latest
 ```
 
 Or from a clone:
