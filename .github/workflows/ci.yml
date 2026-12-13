@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        go: ['1.24.x', '1.26.x']
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: ${{ matrix.go }}
+          cache: true
+
+      - name: gofmt
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then
+            echo "these files need gofmt:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      - name: vet
+        run: go vet ./...
+
+      - name: build
+        run: go build ./...
+
+      - name: test
+        run: go test -race ./...
+
+      - name: run the binary against the sample logs
+        run: |
+          go build -o /tmp/oomwhy ./cmd/oomwhy
+          /tmp/oomwhy scan --log internal/klog/testdata/memcg-oom.log
+          /tmp/oomwhy scan --log internal/klog/testdata/global-oom.log
+          /tmp/oomwhy scan --log internal/klog/testdata/legacy-syslog.log
+          /tmp/oomwhy scan --log internal/klog/testdata/memcg-oom.log --json
